@@ -1,0 +1,32 @@
+{
+  "name": "pocketful-publisher",
+  "version": "1.0.0",
+
+  "scripts": {
+    "start": "node server.js",
+
+    "dev": "vite",
+
+    "build-sdk":
+      "npx terser pocketfulPublisher.js -o dist/pocketfulPublisher.min.js --compress --mangle",
+
+    "build":
+      "vite build",
+
+    "preview":
+      "vite preview"
+  },
+
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.22.2",
+    "node-fetch": "^2.7.0",
+
+    "react": "^19",
+    "react-dom": "^19"
+  },
+
+  "devDependencies": {
+    "vite": "^7"
+  }
+}
